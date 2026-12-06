@@ -1,0 +1,37 @@
+0 HEAD
+1 GEDC
+2 VERS 5.5.1
+1 CHAR UTF-8
+1 SOUR MYHERITAGE
+2 NAME MyHeritage Family Tree Builder
+0 @I1@ INDI
+1 NAME Éva /Fern/
+2 GIVN Éva
+2 SURN Fern
+2 _MARNM Reed
+1 BIRT
+2 DATE ABT 1888
+2 PLAC North Haven
+1 NOTE @N1@
+1 OBJE @M1@
+1 FAMS @F1@
+0 @I2@ INDI
+1 NAME Jules /Reed/
+1 FAMS @F1@
+0 @F1@ FAM
+1 HUSB @I2@
+1 WIFE @I1@
+1 MARR
+2 DATE 1910
+2 SOUR @S1@
+3 PAGE Entry 9
+3 NOTE Registration copy
+0 @S1@ SOUR
+1 TITL North Haven marriages
+0 @N1@ NOTE First line.
+1 CONT Second line.
+0 @M1@ OBJE
+1 FILE https://media.example.invalid/fern.jpg
+2 FORM JPG
+2 TITL Fern portrait
+0 TRLR

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Topola",
+    "url": "https://pewu.github.io/topola/",
+    "workload": "Public demo with seven sample charts",
+    "visibleSelector": "svg#relatives text"
+  },
+  {
+    "name": "Branchwall",
+    "url": "https://branchwall.com/gedcom-viewer",
+    "workload": "Public GEDCOM viewer with fictional sample chart",
+    "visibleSelector": "svg.bw-chart text"
+  }
+]

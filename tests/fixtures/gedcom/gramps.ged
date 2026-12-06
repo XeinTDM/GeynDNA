@@ -1,0 +1,53 @@
+0 HEAD
+1 SOUR Gramps
+2 VERS 6.1
+2 NAME Gramps
+1 GEDC
+2 VERS 5.5.1
+1 CHAR UTF-8
+0 @I1@ INDI
+1 NAME Omar /Lake/
+2 TYPE birth
+1 FAMS @F1@
+0 @I2@ INDI
+1 NAME Toni /Vale/
+2 TYPE birth
+1 FAMS @F1@
+0 @I3@ INDI
+1 NAME Bea /Lake/
+2 TYPE birth
+1 BIRT
+2 DATE 1890
+2 PLAC Pine Hill
+2 SOUR @S1@
+3 PAGE folio 2
+3 QUAY 2
+3 DATA
+4 DATE 1 JAN 1900
+4 TEXT Birth entry transcript.
+3 OBJE @M2@
+1 FAMC @F1@
+2 _FREL birth
+2 _MREL Adopted
+1 OBJE @M1@
+1 OBJE @M2@
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+1 CHIL @I3@
+1 MARR
+2 DATE 1888
+0 @S1@ SOUR
+1 TITL Pine Hill civil register
+1 REPO @R1@
+0 @R1@ REPO
+1 NAME Pine Hill archives
+0 @M1@ OBJE
+1 FILE /original-computer/photos/portrait.png
+2 FORM png
+2 TITL Portrait
+0 @M2@ OBJE
+1 FILE media/ledger.png
+2 FORM png
+2 TITL Ledger
+0 TRLR

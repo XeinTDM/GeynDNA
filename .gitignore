@@ -1,0 +1,33 @@
+/target/
+/tools/benchmarks/node_modules/
+/tools/benchmarks/__pycache__/
+
+# Local trees, backups, and exchange files can contain family records.
+/tree.json
+/tree.lock
+*.library/
+*.sample.json
+*.settings.json
+*.views.json
+*.resume.json
+*.json.history/
+*.sample.lock
+*.settings.lock
+*.views.lock
+*.resume.lock
+*.automatic-backup.lock
+/local-data/
+/local-exports/
+/Pedigree chart.html
+/Family group sheet.html
+/Descendant register.html
+/Research report.html
+*.automatic-backup.json
+* - Geyn backup.json
+*.geynbackup
+*.geynreview
+*.geynsuggestions
+*.gdz
+*.gedzip
+*.ged
+!/tests/fixtures/gedcom/*.ged

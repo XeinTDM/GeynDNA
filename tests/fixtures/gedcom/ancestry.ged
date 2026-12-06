@@ -1,0 +1,42 @@
+0 HEAD
+1 SOUR Ancestry.com Family Trees
+2 VERS 2022.08
+1 GEDC
+2 VERS 5.5.1
+1 CHAR UTF-8
+0 @I1@ INDI
+1 NAME Mira /Alder/
+1 BIRT
+2 DATE 12 MAR 1872
+2 PLAC Bayport
+2 SOUR @S1@
+3 PAGE District 4, entry 19
+3 _APID 1,1234::19
+3 _APID 1,5678::42
+3 DATA
+4 TEXT Entry 19
+4 TEXT Witness: Ada Alder
+3 QUAY 3
+1 RESI
+2 DATE 1900
+2 PLAC Quarry Bay
+1 FAMS @F1@
+0 @I2@ INDI
+1 NAME Robin /Alder/
+1 FAMS @F1@
+0 @I3@ INDI
+1 NAME Lee /Alder/
+1 FAMC @F1@
+0 @F1@ FAM
+1 HUSB @I2@
+1 WIFE @I1@
+1 CHIL @I3@
+1 MARR
+2 DATE 1895
+2 SOUR @S1@
+3 PAGE page 81
+0 @S1@ SOUR
+1 TITL Bayport register
+1 AUTH Municipal archives
+1 PUBL 1880–1910
+0 TRLR

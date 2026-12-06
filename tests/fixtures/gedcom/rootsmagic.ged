@@ -1,0 +1,49 @@
+0 HEAD
+1 GEDC
+2 VERS 5.5.1
+1 CHAR UTF-8
+1 SOUR RootsMagic
+2 NAME RootsMagic
+2 VERS 8.0.0.8367
+0 @I1@ INDI
+1 NAME Ana /Rowan/
+2 _MARNM Clay
+1 OCCU Weaver
+2 DATE 1897
+2 PLAC Hillcrest
+2 SOUR @S1@
+3 PAGE Roll 12
+1 OCCU Teacher
+2 DATE 1903
+2 SOUR @S1@
+3 PAGE Roll 13
+1 FACT 12 years
+2 TYPE Time in service
+2 NOTE Counted from the apprenticeship.
+2 SOUR @S1@
+3 PAGE Roll 14
+1 EVEN
+2 TYPE Apprenticeship
+2 DATE 1892
+1 OBJE
+2 FILE media\portrait.png
+2 FORM png
+2 TITL Portrait
+2 _PHOTO_RIN 1
+1 OBJE
+2 FILE media/missing.png
+2 TITL Missing image
+1 FAMC @F1@
+0 @I2@ INDI
+1 NAME Gail /Rowan/
+0 @F1@ FAM
+1 HUSB @MISSING_PARENT@
+1 WIFE @I2@
+1 CHIL @I1@
+1 CHIL @MISSING_CHILD@
+0 @S1@ SOUR
+1 TITL Hillcrest employment register
+1 OBJE
+2 FILE media/register.png
+2 TITL Register
+0 TRLR
